@@ -1,3 +1,5 @@
+<p align="center"><img src="beeld/logo.png" width="300" alt="Nelleke 3D Modelleke"></p>
+
 # Nelleke 3D-modelleke
 
 Gedetailleerde 3D-modellen (FreeCAD) van gebouwen in Bergen op Zoom, van nu en van vroeger. Alleen de buitenkant. Wat gemeten is en wat aangenomen, staat bij elk model.
