@@ -4,6 +4,12 @@
 
 Gedetailleerde 3D-modellen (FreeCAD) van gebouwen in Bergen op Zoom, van nu en van vroeger. Alleen de buitenkant. **[Bekijk ze op de site en vlieg eromheen](https://nelleke-3d-modelleke.github.io/)**. Wat gemeten is en wat aangenomen, staat bij elk model.
 
+## Op de kaart
+
+[<img src="https://raw.githubusercontent.com/nelleke-3d-modelleke/.github/main/profile/beeld/kaart.webp" width="100%" alt="Kaart van Bergen op Zoom met de gebouwen als ronde foto's. Klik voor de interactieve kaart.">](https://nelleke-3d-modelleke.github.io/#kaart)
+
+**[Open de interactieve kaart](https://nelleke-3d-modelleke.github.io/#kaart)** en klik op een gebouw. Rode rand: verdwenen. Ondergrond: Kadaster, TOP10NL ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)), bewerkt.
+
 | | |
 |---|---|
 | [<img src="https://nelleke-3d-modelleke.github.io/peperbus/beeld/kop-k.webp" width="320" alt="Peperbus en Sint-Gertrudiskerk">](https://nelleke-3d-modelleke.github.io/peperbus/) | **[Peperbus en Sint-Gertrudiskerk](https://nelleke-3d-modelleke.github.io/peperbus/)**<br>Kerktoren en kerk op de Grote Markt<br>[Vlieg rond in 3D](https://nelleke-3d-modelleke.github.io/peperbus/) · [Bestanden](https://github.com/nelleke-3d-modelleke/peperbus) |
