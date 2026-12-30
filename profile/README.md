@@ -8,7 +8,7 @@ Gedetailleerde 3D-modellen (FreeCAD) van gebouwen in Bergen op Zoom, van nu en v
 
 [<img src="https://raw.githubusercontent.com/nelleke-3d-modelleke/.github/main/profile/beeld/kaart.webp" width="100%" alt="Kaart van Bergen op Zoom met de gebouwen als ronde foto's. Klik voor de interactieve kaart.">](https://nelleke-3d-modelleke.github.io/#kaart)
 
-**[Open de interactieve kaart](https://nelleke-3d-modelleke.github.io/#kaart)** en klik op een gebouw. Rode rand: verdwenen. Ondergrond: Kadaster, TOP10NL ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)), bewerkt.
+**[Open de interactieve kaart](https://nelleke-3d-modelleke.github.io/#kaart)** en klik op een gebouw. Je kunt hem ook bekijken als potloodtekening, blauwdruk, aquarel of in een van de andere tekenstijlen. Rode rand: verdwenen. Ondergrond: Kadaster, TOP10NL ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl)), bewerkt.
 
 | | |
 |---|---|
